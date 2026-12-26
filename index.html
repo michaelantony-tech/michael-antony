@@ -705,8 +705,17 @@ try {
   const pGeo = new THREE.BufferGeometry();
   pGeo.setAttribute('position', new THREE.BufferAttribute(pos,3));
   pGeo.setAttribute('color', new THREE.BufferAttribute(col,3));
+  const spriteCanvas = document.createElement('canvas');
+  spriteCanvas.width = spriteCanvas.height = 64;
+  const sctx = spriteCanvas.getContext('2d');
+  const grad = sctx.createRadialGradient(32,32,0,32,32,32);
+  grad.addColorStop(0,'rgba(255,255,255,1)');
+  grad.addColorStop(.35,'rgba(255,255,255,.85)');
+  grad.addColorStop(1,'rgba(255,255,255,0)');
+  sctx.fillStyle = grad; sctx.fillRect(0,0,64,64);
+  const sprite = new THREE.CanvasTexture(spriteCanvas);
   const galaxy = new THREE.Points(pGeo, new THREE.PointsMaterial({
-    size:.055, vertexColors:true, transparent:true, opacity:.9,
+    size:.16, map:sprite, vertexColors:true, transparent:true, opacity:.95,
     blending:THREE.AdditiveBlending, depthWrite:false
   }));
   world.add(galaxy);
@@ -714,7 +723,7 @@ try {
   /* wireframe core */
   const core = new THREE.Mesh(
     new THREE.IcosahedronGeometry(2.35, 1),
-    new THREE.MeshBasicMaterial({color:0x8b5cf6, wireframe:true, transparent:true, opacity:.5})
+    new THREE.MeshBasicMaterial({color:0x8b5cf6, wireframe:true, transparent:true, opacity:.38})
   );
   core.position.set(4.6, 1.1, -3.5);
   world.add(core);
