@@ -4,7 +4,7 @@ Personal portfolio website of **Michael Antony**, final-year B.E. Electronics & 
 
 Live: https://funky-monkey10.github.io/michael-antony/
 
-Built with plain HTML, CSS and JavaScript in an Atmospheric Glass style: frosted glass panels over a deep blue, purple and pink gradient, a signal-particle canvas, filterable project showcase with custom illustrations, skills, journey timeline and certifications, all from my resume. Responsive and accessible, with keyboard focus states and reduced-motion support.
+Built with plain HTML, CSS and JavaScript in an Atmospheric Glass style: frosted glass panels over a deep blue, purple and pink gradient, a signal-particle canvas, an animated portrait entrance with parallax tilt, filterable project showcase with custom illustrations, skills, journey timeline and certifications, all from my resume. Responsive and accessible, with keyboard focus states and reduced-motion support.
 
 - GitHub: https://github.com/Funky-Monkey10
 - LinkedIn: https://www.linkedin.com/in/michael-a-11a333290
