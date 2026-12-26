@@ -1,10 +1,10 @@
 # Michael Antony — Portfolio
 
-Personal portfolio website of **Michael Antony**, final-year B.E. Electronics & Communication Engineering student at Rajalakshmi Engineering College (2027), Java & full-stack developer.
+Personal portfolio website of **Michael Antony**, final-year B.E. Electronics & Communication Engineering student at Rajalakshmi Engineering College (2027), Java-first software developer building full-stack web apps with Django and React, plus AI systems with OpenCV.
 
-🌐 Live: https://funky-monkey10.github.io/
+Live: https://funky-monkey10.github.io/michael-antony/
 
-Built with plain HTML, CSS and JavaScript — dark aurora UI, typing hero, animated stats, tilt project cards, skills, journey timeline and certifications, all from my resume.
+Built with plain HTML, CSS and JavaScript in an Atmospheric Glass style: frosted glass panels over a deep blue, purple and pink gradient, a signal-particle canvas, filterable project showcase with custom illustrations, skills, journey timeline and certifications, all from my resume. Responsive and accessible, with keyboard focus states and reduced-motion support.
 
 - GitHub: https://github.com/Funky-Monkey10
 - LinkedIn: https://www.linkedin.com/in/michael-a-11a333290
